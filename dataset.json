@@ -126,10 +126,11 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
-  "latest": "2026-09",
-  "prev": "2026-08",
+  "latest": "2026-10",
+  "prev": "2026-09",
   "by_period": {
     "2026-05": {
       "total_pais": 4950,
@@ -8217,6 +8218,1644 @@
         "premium": 573,
         "otras": 175,
         "electrica": 19
+      }
+    },
+    "2026-10": {
+      "total_pais": 4853,
+      "n_marcas": 69,
+      "hhi": 1352,
+      "top3_share": 61.1,
+      "nac_marcas": {
+        "BACCIO": 1070,
+        "YUMBO": 964,
+        "ZANELLA": 933,
+        "HONDA": 273,
+        "LIFAN": 191,
+        "VITAL": 189,
+        "YAMAHA": 158,
+        "KEEWAY": 137,
+        "BAJAJ": 106,
+        "DIRTY": 96,
+        "KIOTO": 87,
+        "TVS": 67,
+        "CFMOTO": 65,
+        "ZENDA": 49,
+        "LONCIN": 46,
+        "KTM": 37,
+        "SUZUKI": 29,
+        "VMOTO": 29,
+        "ARES": 25,
+        "QJ": 23,
+        "VOGE": 22,
+        "RAVELAND": 21,
+        "KOVE": 19,
+        "CFLITE": 18,
+        "BMW": 17,
+        "ZONTES": 15,
+        "MORBIDELLI": 13,
+        "KAWASAKI": 12,
+        "TANGO": 10,
+        "ROYAL ENFIELD": 10,
+        "XAPRIL": 9,
+        "E-YUMBO": 9,
+        "TRIKE": 9,
+        "VELOSOLEX": 9,
+        "KILAND": 6,
+        "TITAN": 6,
+        "ZXMOTO": 6,
+        "FEROZ": 6,
+        "BENELLI": 5,
+        "HAOJUE": 5,
+        "HENSIM": 5,
+        "K": 5,
+        "VINCE": 4,
+        "SANYANG": 3,
+        "APRILIA": 2,
+        "TORO": 2,
+        "VERADO": 2,
+        "YIWO TRADING": 2,
+        "BETA": 2,
+        "RIP COLOR": 2,
+        "STAR": 2,
+        "XMOTOS": 2,
+        "TXM": 2,
+        "CITY COCO": 2,
+        "GOLDTECH": 1,
+        "MOTORI": 1,
+        "TAKKAI": 1,
+        "MOTO MORINI": 1,
+        "GAS GAS": 1,
+        "LANDFORCE": 1,
+        "ROCKET": 1,
+        "KAYO": 1,
+        "VESPA": 1,
+        "COMET BRAND CM120": 1,
+        "KYMCO": 1,
+        "NIU": 1,
+        "TIMA": 1,
+        "YADEA": 1,
+        "YASUKI CHANGHE": 1
+      },
+      "deptos": {
+        "Montevideo": {
+          "total": 1286,
+          "marcas": {
+            "ZANELLA": 293,
+            "YUMBO": 227,
+            "BACCIO": 161,
+            "LIFAN": 60,
+            "BAJAJ": 59,
+            "HONDA": 58,
+            "KEEWAY": 48,
+            "YAMAHA": 45,
+            "VITAL": 40,
+            "ZENDA": 30,
+            "VMOTO": 29,
+            "TVS": 24,
+            "CFMOTO": 22,
+            "DIRTY": 22,
+            "KIOTO": 20,
+            "KTM": 18,
+            "LONCIN": 18,
+            "ZONTES": 14,
+            "SUZUKI": 13,
+            "BMW": 10,
+            "QJ": 10,
+            "MORBIDELLI": 8,
+            "KAWASAKI": 7,
+            "KOVE": 7,
+            "CFLITE": 6,
+            "VOGE": 5,
+            "ZXMOTO": 5,
+            "ROYAL ENFIELD": 4,
+            "BENELLI": 3,
+            "HAOJUE": 3,
+            "CITY COCO": 2,
+            "HENSIM": 2,
+            "SANYANG": 2,
+            "VELOSOLEX": 2,
+            "E-YUMBO": 1,
+            "K": 1,
+            "KYMCO": 1,
+            "NIU": 1,
+            "TIMA": 1,
+            "TORO": 1,
+            "YADEA": 1,
+            "YASUKI CHANGHE": 1,
+            "YIWO TRADING": 1
+          }
+        },
+        "Canelones": {
+          "total": 729,
+          "marcas": {
+            "ZANELLA": 206,
+            "BACCIO": 125,
+            "YUMBO": 123,
+            "KIOTO": 35,
+            "LIFAN": 30,
+            "KEEWAY": 29,
+            "VITAL": 28,
+            "HONDA": 23,
+            "BAJAJ": 21,
+            "YAMAHA": 15,
+            "ZENDA": 13,
+            "CFMOTO": 12,
+            "DIRTY": 10,
+            "TVS": 8,
+            "ARES": 5,
+            "QJ": 4,
+            "CFLITE": 3,
+            "KTM": 3,
+            "LONCIN": 3,
+            "TRIKE": 3,
+            "BMW": 2,
+            "E-YUMBO": 2,
+            "KOVE": 2,
+            "ROYAL ENFIELD": 2,
+            "SUZUKI": 2,
+            "TANGO": 2,
+            "VINCE": 2,
+            "VOGE": 2,
+            "APRILIA": 1,
+            "BENELLI": 1,
+            "GOLDTECH": 1,
+            "HAOJUE": 1,
+            "HENSIM": 1,
+            "K": 1,
+            "KILAND": 1,
+            "MORBIDELLI": 1,
+            "MOTORI": 1,
+            "TAKKAI": 1,
+            "TITAN": 1,
+            "TORO": 1,
+            "VERADO": 1,
+            "ZONTES": 1
+          }
+        },
+        "Maldonado": {
+          "total": 518,
+          "marcas": {
+            "BACCIO": 157,
+            "YUMBO": 88,
+            "ZANELLA": 64,
+            "HONDA": 31,
+            "YAMAHA": 30,
+            "VITAL": 17,
+            "KEEWAY": 15,
+            "CFMOTO": 12,
+            "BAJAJ": 11,
+            "TVS": 11,
+            "DIRTY": 10,
+            "LIFAN": 10,
+            "KTM": 7,
+            "CFLITE": 6,
+            "LONCIN": 6,
+            "SUZUKI": 5,
+            "FEROZ": 4,
+            "QJ": 4,
+            "BMW": 3,
+            "ROYAL ENFIELD": 3,
+            "VOGE": 3,
+            "KAWASAKI": 2,
+            "KOVE": 2,
+            "MORBIDELLI": 2,
+            "RAVELAND": 2,
+            "TRIKE": 2,
+            "TXM": 2,
+            "ZENDA": 2,
+            "ARES": 1,
+            "BETA": 1,
+            "KAYO": 1,
+            "KIOTO": 1,
+            "TITAN": 1,
+            "VELOSOLEX": 1,
+            "VESPA": 1
+          }
+        },
+        "Salto": {
+          "total": 247,
+          "marcas": {
+            "BACCIO": 88,
+            "YUMBO": 49,
+            "ZANELLA": 37,
+            "LIFAN": 23,
+            "YAMAHA": 15,
+            "HONDA": 14,
+            "VITAL": 11,
+            "DIRTY": 2,
+            "KEEWAY": 2,
+            "ARES": 1,
+            "CFLITE": 1,
+            "CFMOTO": 1,
+            "E-YUMBO": 1,
+            "KOVE": 1,
+            "KTM": 1
+          }
+        },
+        "Paysandú": {
+          "total": 223,
+          "marcas": {
+            "ZANELLA": 62,
+            "BACCIO": 55,
+            "YUMBO": 55,
+            "HONDA": 10,
+            "LIFAN": 7,
+            "VITAL": 6,
+            "CFMOTO": 5,
+            "YAMAHA": 5,
+            "LONCIN": 4,
+            "TVS": 3,
+            "KEEWAY": 2,
+            "CFLITE": 1,
+            "GAS GAS": 1,
+            "KAWASAKI": 1,
+            "KILAND": 1,
+            "KOVE": 1,
+            "MORBIDELLI": 1,
+            "QJ": 1,
+            "RIP COLOR": 1,
+            "VOGE": 1
+          }
+        },
+        "Cerro Largo": {
+          "total": 209,
+          "marcas": {
+            "BACCIO": 55,
+            "YUMBO": 49,
+            "ZANELLA": 24,
+            "HONDA": 13,
+            "VITAL": 11,
+            "DIRTY": 10,
+            "TVS": 9,
+            "YAMAHA": 8,
+            "KEEWAY": 7,
+            "LIFAN": 7,
+            "ARES": 4,
+            "KIOTO": 3,
+            "QJ": 2,
+            "CFMOTO": 1,
+            "KAWASAKI": 1,
+            "MOTO MORINI": 1,
+            "TANGO": 1,
+            "VELOSOLEX": 1,
+            "YIWO TRADING": 1,
+            "ZXMOTO": 1
+          }
+        },
+        "Colonia": {
+          "total": 206,
+          "marcas": {
+            "BACCIO": 57,
+            "YUMBO": 37,
+            "ZANELLA": 24,
+            "HONDA": 19,
+            "YAMAHA": 17,
+            "VITAL": 14,
+            "RAVELAND": 8,
+            "LIFAN": 7,
+            "KEEWAY": 4,
+            "TVS": 4,
+            "SUZUKI": 3,
+            "LONCIN": 2,
+            "APRILIA": 1,
+            "BETA": 1,
+            "BMW": 1,
+            "CFMOTO": 1,
+            "DIRTY": 1,
+            "KTM": 1,
+            "TITAN": 1,
+            "VELOSOLEX": 1,
+            "VOGE": 1,
+            "ZENDA": 1
+          }
+        },
+        "San José": {
+          "total": 197,
+          "marcas": {
+            "YUMBO": 54,
+            "BACCIO": 41,
+            "ZANELLA": 34,
+            "KEEWAY": 11,
+            "DIRTY": 5,
+            "HONDA": 5,
+            "LONCIN": 5,
+            "TVS": 5,
+            "LIFAN": 4,
+            "YAMAHA": 4,
+            "BAJAJ": 3,
+            "CFMOTO": 3,
+            "E-YUMBO": 3,
+            "RAVELAND": 3,
+            "K": 2,
+            "VITAL": 2,
+            "VOGE": 2,
+            "ARES": 1,
+            "BENELLI": 1,
+            "HAOJUE": 1,
+            "HENSIM": 1,
+            "KILAND": 1,
+            "KOVE": 1,
+            "KTM": 1,
+            "MORBIDELLI": 1,
+            "SUZUKI": 1,
+            "TANGO": 1,
+            "TRIKE": 1
+          }
+        },
+        "Soriano": {
+          "total": 175,
+          "marcas": {
+            "BACCIO": 53,
+            "YUMBO": 41,
+            "ZANELLA": 22,
+            "LIFAN": 8,
+            "RAVELAND": 8,
+            "DIRTY": 5,
+            "HONDA": 4,
+            "KEEWAY": 4,
+            "VELOSOLEX": 4,
+            "VITAL": 4,
+            "KIOTO": 3,
+            "BAJAJ": 2,
+            "STAR": 2,
+            "VOGE": 2,
+            "YAMAHA": 2,
+            "ARES": 1,
+            "BMW": 1,
+            "CFMOTO": 1,
+            "E-YUMBO": 1,
+            "KOVE": 1,
+            "LONCIN": 1,
+            "SANYANG": 1,
+            "SUZUKI": 1,
+            "TANGO": 1,
+            "TVS": 1,
+            "XMOTOS": 1
+          }
+        },
+        "Rocha": {
+          "total": 166,
+          "marcas": {
+            "BACCIO": 54,
+            "ZANELLA": 27,
+            "YUMBO": 24,
+            "HONDA": 13,
+            "VITAL": 10,
+            "DIRTY": 7,
+            "KIOTO": 7,
+            "LIFAN": 5,
+            "ARES": 3,
+            "LONCIN": 3,
+            "BAJAJ": 2,
+            "VOGE": 2,
+            "CFMOTO": 1,
+            "FEROZ": 1,
+            "K": 1,
+            "KOVE": 1,
+            "KTM": 1,
+            "TANGO": 1,
+            "XMOTOS": 1,
+            "YAMAHA": 1,
+            "ZENDA": 1
+          }
+        },
+        "Tacuarembó": {
+          "total": 146,
+          "marcas": {
+            "BACCIO": 34,
+            "YUMBO": 32,
+            "HONDA": 23,
+            "KIOTO": 13,
+            "VITAL": 12,
+            "ZANELLA": 9,
+            "DIRTY": 4,
+            "KEEWAY": 2,
+            "KTM": 2,
+            "LIFAN": 2,
+            "TRIKE": 2,
+            "TVS": 2,
+            "ARES": 1,
+            "BAJAJ": 1,
+            "CFMOTO": 1,
+            "KILAND": 1,
+            "KOVE": 1,
+            "LONCIN": 1,
+            "SUZUKI": 1,
+            "VINCE": 1,
+            "YAMAHA": 1
+          }
+        },
+        "Durazno": {
+          "total": 120,
+          "marcas": {
+            "ZANELLA": 37,
+            "BACCIO": 28,
+            "YUMBO": 12,
+            "HONDA": 11,
+            "VITAL": 11,
+            "LIFAN": 4,
+            "KEEWAY": 3,
+            "BAJAJ": 2,
+            "DIRTY": 2,
+            "KIOTO": 2,
+            "TANGO": 2,
+            "YAMAHA": 2,
+            "KILAND": 1,
+            "KTM": 1,
+            "LONCIN": 1,
+            "VOGE": 1
+          }
+        },
+        "Florida": {
+          "total": 119,
+          "marcas": {
+            "BACCIO": 37,
+            "YUMBO": 32,
+            "ZANELLA": 17,
+            "HONDA": 9,
+            "YAMAHA": 5,
+            "LIFAN": 4,
+            "DIRTY": 3,
+            "KEEWAY": 2,
+            "ARES": 1,
+            "BAJAJ": 1,
+            "CFMOTO": 1,
+            "COMET BRAND CM120": 1,
+            "QJ": 1,
+            "SUZUKI": 1,
+            "TITAN": 1,
+            "TRIKE": 1,
+            "VITAL": 1,
+            "ZENDA": 1
+          }
+        },
+        "Treinta y Tres": {
+          "total": 101,
+          "marcas": {
+            "BACCIO": 32,
+            "YUMBO": 29,
+            "VITAL": 8,
+            "ZANELLA": 7,
+            "DIRTY": 4,
+            "HONDA": 4,
+            "KEEWAY": 3,
+            "CFMOTO": 2,
+            "KIOTO": 2,
+            "LIFAN": 2,
+            "ARES": 1,
+            "FEROZ": 1,
+            "KAWASAKI": 1,
+            "KILAND": 1,
+            "LANDFORCE": 1,
+            "ROCKET": 1,
+            "SUZUKI": 1,
+            "YAMAHA": 1
+          }
+        },
+        "Rivera": {
+          "total": 101,
+          "marcas": {
+            "YUMBO": 49,
+            "BACCIO": 19,
+            "HONDA": 11,
+            "ZANELLA": 11,
+            "VITAL": 2,
+            "BAJAJ": 1,
+            "DIRTY": 1,
+            "KEEWAY": 1,
+            "KIOTO": 1,
+            "KTM": 1,
+            "LIFAN": 1,
+            "LONCIN": 1,
+            "TITAN": 1,
+            "VINCE": 1
+          }
+        },
+        "Artigas": {
+          "total": 97,
+          "marcas": {
+            "YUMBO": 26,
+            "ZANELLA": 14,
+            "BACCIO": 10,
+            "HONDA": 9,
+            "XAPRIL": 9,
+            "VITAL": 8,
+            "DIRTY": 6,
+            "LIFAN": 6,
+            "ARES": 2,
+            "TANGO": 2,
+            "YAMAHA": 2,
+            "BAJAJ": 1,
+            "KEEWAY": 1,
+            "KTM": 1
+          }
+        },
+        "Río Negro": {
+          "total": 94,
+          "marcas": {
+            "BACCIO": 29,
+            "ZANELLA": 25,
+            "YUMBO": 16,
+            "HONDA": 9,
+            "YAMAHA": 4,
+            "LIFAN": 2,
+            "ARES": 1,
+            "BAJAJ": 1,
+            "CFLITE": 1,
+            "DIRTY": 1,
+            "KOVE": 1,
+            "RIP COLOR": 1,
+            "TITAN": 1,
+            "VITAL": 1,
+            "VOGE": 1
+          }
+        },
+        "Lavalleja": {
+          "total": 72,
+          "marcas": {
+            "BACCIO": 27,
+            "ZANELLA": 13,
+            "YUMBO": 11,
+            "HONDA": 4,
+            "DIRTY": 3,
+            "KEEWAY": 3,
+            "VITAL": 2,
+            "VOGE": 2,
+            "ARES": 1,
+            "CFMOTO": 1,
+            "KOVE": 1,
+            "LONCIN": 1,
+            "QJ": 1,
+            "ROYAL ENFIELD": 1,
+            "YAMAHA": 1
+          }
+        },
+        "Flores": {
+          "total": 47,
+          "marcas": {
+            "YUMBO": 10,
+            "LIFAN": 9,
+            "BACCIO": 8,
+            "ZANELLA": 7,
+            "HONDA": 3,
+            "ARES": 2,
+            "BAJAJ": 1,
+            "CFMOTO": 1,
+            "E-YUMBO": 1,
+            "HENSIM": 1,
+            "SUZUKI": 1,
+            "VERADO": 1,
+            "VITAL": 1,
+            "ZENDA": 1
+          }
+        }
+      },
+      "brand_stats": {
+        "ARES": {
+          "total": 25,
+          "share": 0.52,
+          "n_deptos": 14,
+          "penetracion": 74,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 2,
+            "Canelones": 5,
+            "Cerro Largo": 4,
+            "Flores": 2,
+            "Salto": 1,
+            "Tacuarembó": 1,
+            "Soriano": 1,
+            "Río Negro": 1,
+            "San José": 1,
+            "Treinta y Tres": 1,
+            "Maldonado": 1,
+            "Rocha": 3,
+            "Florida": 1,
+            "Lavalleja": 1
+          }
+        },
+        "BACCIO": {
+          "total": 1070,
+          "share": 22.05,
+          "n_deptos": 19,
+          "penetracion": 100,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 10,
+            "Canelones": 125,
+            "Cerro Largo": 55,
+            "Colonia": 57,
+            "Durazno": 28,
+            "Flores": 8,
+            "Salto": 88,
+            "Paysandú": 55,
+            "Tacuarembó": 34,
+            "Soriano": 53,
+            "Río Negro": 29,
+            "San José": 41,
+            "Treinta y Tres": 32,
+            "Maldonado": 157,
+            "Rocha": 54,
+            "Florida": 37,
+            "Rivera": 19,
+            "Lavalleja": 27,
+            "Montevideo": 161
+          }
+        },
+        "BAJAJ": {
+          "total": 106,
+          "share": 2.18,
+          "n_deptos": 13,
+          "penetracion": 68,
+          "seg": "media",
+          "presencia": {
+            "Artigas": 1,
+            "Canelones": 21,
+            "Durazno": 2,
+            "Flores": 1,
+            "Tacuarembó": 1,
+            "Soriano": 2,
+            "Río Negro": 1,
+            "San José": 3,
+            "Maldonado": 11,
+            "Rocha": 2,
+            "Florida": 1,
+            "Rivera": 1,
+            "Montevideo": 59
+          }
+        },
+        "DIRTY": {
+          "total": 96,
+          "share": 1.98,
+          "n_deptos": 17,
+          "penetracion": 89,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 6,
+            "Canelones": 10,
+            "Cerro Largo": 10,
+            "Colonia": 1,
+            "Durazno": 2,
+            "Salto": 2,
+            "Tacuarembó": 4,
+            "Soriano": 5,
+            "Río Negro": 1,
+            "San José": 5,
+            "Treinta y Tres": 4,
+            "Maldonado": 10,
+            "Rocha": 7,
+            "Florida": 3,
+            "Rivera": 1,
+            "Lavalleja": 3,
+            "Montevideo": 22
+          }
+        },
+        "HONDA": {
+          "total": 273,
+          "share": 5.63,
+          "n_deptos": 19,
+          "penetracion": 100,
+          "seg": "premium",
+          "presencia": {
+            "Artigas": 9,
+            "Canelones": 23,
+            "Cerro Largo": 13,
+            "Colonia": 19,
+            "Durazno": 11,
+            "Flores": 3,
+            "Salto": 14,
+            "Paysandú": 10,
+            "Tacuarembó": 23,
+            "Soriano": 4,
+            "Río Negro": 9,
+            "San José": 5,
+            "Treinta y Tres": 4,
+            "Maldonado": 31,
+            "Rocha": 13,
+            "Florida": 9,
+            "Rivera": 11,
+            "Lavalleja": 4,
+            "Montevideo": 58
+          }
+        },
+        "KEEWAY": {
+          "total": 137,
+          "share": 2.82,
+          "n_deptos": 16,
+          "penetracion": 84,
+          "seg": "media",
+          "presencia": {
+            "Artigas": 1,
+            "Canelones": 29,
+            "Cerro Largo": 7,
+            "Colonia": 4,
+            "Durazno": 3,
+            "Salto": 2,
+            "Paysandú": 2,
+            "Tacuarembó": 2,
+            "Soriano": 4,
+            "San José": 11,
+            "Treinta y Tres": 3,
+            "Maldonado": 15,
+            "Florida": 2,
+            "Rivera": 1,
+            "Lavalleja": 3,
+            "Montevideo": 48
+          }
+        },
+        "KTM": {
+          "total": 37,
+          "share": 0.76,
+          "n_deptos": 11,
+          "penetracion": 58,
+          "seg": "premium",
+          "presencia": {
+            "Artigas": 1,
+            "Canelones": 3,
+            "Colonia": 1,
+            "Durazno": 1,
+            "Salto": 1,
+            "Tacuarembó": 2,
+            "San José": 1,
+            "Maldonado": 7,
+            "Rocha": 1,
+            "Rivera": 1,
+            "Montevideo": 18
+          }
+        },
+        "LIFAN": {
+          "total": 191,
+          "share": 3.94,
+          "n_deptos": 18,
+          "penetracion": 95,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 6,
+            "Canelones": 30,
+            "Cerro Largo": 7,
+            "Colonia": 7,
+            "Durazno": 4,
+            "Flores": 9,
+            "Salto": 23,
+            "Paysandú": 7,
+            "Tacuarembó": 2,
+            "Soriano": 8,
+            "Río Negro": 2,
+            "San José": 4,
+            "Treinta y Tres": 2,
+            "Maldonado": 10,
+            "Rocha": 5,
+            "Florida": 4,
+            "Rivera": 1,
+            "Montevideo": 60
+          }
+        },
+        "TANGO": {
+          "total": 10,
+          "share": 0.21,
+          "n_deptos": 7,
+          "penetracion": 37,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 2,
+            "Canelones": 2,
+            "Cerro Largo": 1,
+            "Durazno": 2,
+            "Soriano": 1,
+            "San José": 1,
+            "Rocha": 1
+          }
+        },
+        "VITAL": {
+          "total": 189,
+          "share": 3.89,
+          "n_deptos": 19,
+          "penetracion": 100,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 8,
+            "Canelones": 28,
+            "Cerro Largo": 11,
+            "Colonia": 14,
+            "Durazno": 11,
+            "Flores": 1,
+            "Salto": 11,
+            "Paysandú": 6,
+            "Tacuarembó": 12,
+            "Soriano": 4,
+            "Río Negro": 1,
+            "San José": 2,
+            "Treinta y Tres": 8,
+            "Maldonado": 17,
+            "Rocha": 10,
+            "Florida": 1,
+            "Rivera": 2,
+            "Lavalleja": 2,
+            "Montevideo": 40
+          }
+        },
+        "XAPRIL": {
+          "total": 9,
+          "share": 0.19,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 9
+          }
+        },
+        "YAMAHA": {
+          "total": 158,
+          "share": 3.26,
+          "n_deptos": 17,
+          "penetracion": 89,
+          "seg": "premium",
+          "presencia": {
+            "Artigas": 2,
+            "Canelones": 15,
+            "Cerro Largo": 8,
+            "Colonia": 17,
+            "Durazno": 2,
+            "Salto": 15,
+            "Paysandú": 5,
+            "Tacuarembó": 1,
+            "Soriano": 2,
+            "Río Negro": 4,
+            "San José": 4,
+            "Treinta y Tres": 1,
+            "Maldonado": 30,
+            "Rocha": 1,
+            "Florida": 5,
+            "Lavalleja": 1,
+            "Montevideo": 45
+          }
+        },
+        "YUMBO": {
+          "total": 964,
+          "share": 19.86,
+          "n_deptos": 19,
+          "penetracion": 100,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 26,
+            "Canelones": 123,
+            "Cerro Largo": 49,
+            "Colonia": 37,
+            "Durazno": 12,
+            "Flores": 10,
+            "Salto": 49,
+            "Paysandú": 55,
+            "Tacuarembó": 32,
+            "Soriano": 41,
+            "Río Negro": 16,
+            "San José": 54,
+            "Treinta y Tres": 29,
+            "Maldonado": 88,
+            "Rocha": 24,
+            "Florida": 32,
+            "Rivera": 49,
+            "Lavalleja": 11,
+            "Montevideo": 227
+          }
+        },
+        "ZANELLA": {
+          "total": 933,
+          "share": 19.23,
+          "n_deptos": 19,
+          "penetracion": 100,
+          "seg": "economica",
+          "presencia": {
+            "Artigas": 14,
+            "Canelones": 206,
+            "Cerro Largo": 24,
+            "Colonia": 24,
+            "Durazno": 37,
+            "Flores": 7,
+            "Salto": 37,
+            "Paysandú": 62,
+            "Tacuarembó": 9,
+            "Soriano": 22,
+            "Río Negro": 25,
+            "San José": 34,
+            "Treinta y Tres": 7,
+            "Maldonado": 64,
+            "Rocha": 27,
+            "Florida": 17,
+            "Rivera": 11,
+            "Lavalleja": 13,
+            "Montevideo": 293
+          }
+        },
+        "APRILIA": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "premium",
+          "presencia": {
+            "Canelones": 1,
+            "Colonia": 1
+          }
+        },
+        "BENELLI": {
+          "total": 5,
+          "share": 0.1,
+          "n_deptos": 3,
+          "penetracion": 16,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 1,
+            "San José": 1,
+            "Montevideo": 3
+          }
+        },
+        "BMW": {
+          "total": 17,
+          "share": 0.35,
+          "n_deptos": 5,
+          "penetracion": 26,
+          "seg": "premium",
+          "presencia": {
+            "Canelones": 2,
+            "Colonia": 1,
+            "Soriano": 1,
+            "Maldonado": 3,
+            "Montevideo": 10
+          }
+        },
+        "CFLITE": {
+          "total": 18,
+          "share": 0.37,
+          "n_deptos": 6,
+          "penetracion": 32,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 3,
+            "Salto": 1,
+            "Paysandú": 1,
+            "Río Negro": 1,
+            "Maldonado": 6,
+            "Montevideo": 6
+          }
+        },
+        "CFMOTO": {
+          "total": 65,
+          "share": 1.34,
+          "n_deptos": 15,
+          "penetracion": 79,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 12,
+            "Cerro Largo": 1,
+            "Colonia": 1,
+            "Flores": 1,
+            "Salto": 1,
+            "Paysandú": 5,
+            "Tacuarembó": 1,
+            "Soriano": 1,
+            "San José": 3,
+            "Treinta y Tres": 2,
+            "Maldonado": 12,
+            "Rocha": 1,
+            "Florida": 1,
+            "Lavalleja": 1,
+            "Montevideo": 22
+          }
+        },
+        "E-YUMBO": {
+          "total": 9,
+          "share": 0.19,
+          "n_deptos": 6,
+          "penetracion": 32,
+          "seg": "electrica",
+          "presencia": {
+            "Canelones": 2,
+            "Flores": 1,
+            "Salto": 1,
+            "Soriano": 1,
+            "San José": 3,
+            "Montevideo": 1
+          }
+        },
+        "GOLDTECH": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1
+          }
+        },
+        "HAOJUE": {
+          "total": 5,
+          "share": 0.1,
+          "n_deptos": 3,
+          "penetracion": 16,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 1,
+            "San José": 1,
+            "Montevideo": 3
+          }
+        },
+        "HENSIM": {
+          "total": 5,
+          "share": 0.1,
+          "n_deptos": 4,
+          "penetracion": 21,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1,
+            "Flores": 1,
+            "San José": 1,
+            "Montevideo": 2
+          }
+        },
+        "K": {
+          "total": 5,
+          "share": 0.1,
+          "n_deptos": 4,
+          "penetracion": 21,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1,
+            "San José": 2,
+            "Rocha": 1,
+            "Montevideo": 1
+          }
+        },
+        "KILAND": {
+          "total": 6,
+          "share": 0.12,
+          "n_deptos": 6,
+          "penetracion": 32,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1,
+            "Durazno": 1,
+            "Paysandú": 1,
+            "Tacuarembó": 1,
+            "San José": 1,
+            "Treinta y Tres": 1
+          }
+        },
+        "KIOTO": {
+          "total": 87,
+          "share": 1.79,
+          "n_deptos": 10,
+          "penetracion": 53,
+          "seg": "economica",
+          "presencia": {
+            "Canelones": 35,
+            "Cerro Largo": 3,
+            "Durazno": 2,
+            "Tacuarembó": 13,
+            "Soriano": 3,
+            "Treinta y Tres": 2,
+            "Maldonado": 1,
+            "Rocha": 7,
+            "Rivera": 1,
+            "Montevideo": 20
+          }
+        },
+        "KOVE": {
+          "total": 19,
+          "share": 0.39,
+          "n_deptos": 11,
+          "penetracion": 58,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 2,
+            "Salto": 1,
+            "Paysandú": 1,
+            "Tacuarembó": 1,
+            "Soriano": 1,
+            "Río Negro": 1,
+            "San José": 1,
+            "Maldonado": 2,
+            "Rocha": 1,
+            "Lavalleja": 1,
+            "Montevideo": 7
+          }
+        },
+        "LONCIN": {
+          "total": 46,
+          "share": 0.95,
+          "n_deptos": 12,
+          "penetracion": 63,
+          "seg": "economica",
+          "presencia": {
+            "Canelones": 3,
+            "Colonia": 2,
+            "Durazno": 1,
+            "Paysandú": 4,
+            "Tacuarembó": 1,
+            "Soriano": 1,
+            "San José": 5,
+            "Maldonado": 6,
+            "Rocha": 3,
+            "Rivera": 1,
+            "Lavalleja": 1,
+            "Montevideo": 18
+          }
+        },
+        "MORBIDELLI": {
+          "total": 13,
+          "share": 0.27,
+          "n_deptos": 5,
+          "penetracion": 26,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1,
+            "Paysandú": 1,
+            "San José": 1,
+            "Maldonado": 2,
+            "Montevideo": 8
+          }
+        },
+        "MOTORI": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1
+          }
+        },
+        "QJ": {
+          "total": 23,
+          "share": 0.47,
+          "n_deptos": 7,
+          "penetracion": 37,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 4,
+            "Cerro Largo": 2,
+            "Paysandú": 1,
+            "Maldonado": 4,
+            "Florida": 1,
+            "Lavalleja": 1,
+            "Montevideo": 10
+          }
+        },
+        "ROYAL ENFIELD": {
+          "total": 10,
+          "share": 0.21,
+          "n_deptos": 4,
+          "penetracion": 21,
+          "seg": "premium",
+          "presencia": {
+            "Canelones": 2,
+            "Maldonado": 3,
+            "Lavalleja": 1,
+            "Montevideo": 4
+          }
+        },
+        "SUZUKI": {
+          "total": 29,
+          "share": 0.6,
+          "n_deptos": 10,
+          "penetracion": 53,
+          "seg": "premium",
+          "presencia": {
+            "Canelones": 2,
+            "Colonia": 3,
+            "Flores": 1,
+            "Tacuarembó": 1,
+            "Soriano": 1,
+            "San José": 1,
+            "Treinta y Tres": 1,
+            "Maldonado": 5,
+            "Florida": 1,
+            "Montevideo": 13
+          }
+        },
+        "TAKKAI": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1
+          }
+        },
+        "TITAN": {
+          "total": 6,
+          "share": 0.12,
+          "n_deptos": 6,
+          "penetracion": 32,
+          "seg": "economica",
+          "presencia": {
+            "Canelones": 1,
+            "Colonia": 1,
+            "Río Negro": 1,
+            "Maldonado": 1,
+            "Florida": 1,
+            "Rivera": 1
+          }
+        },
+        "TORO": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1,
+            "Montevideo": 1
+          }
+        },
+        "TRIKE": {
+          "total": 9,
+          "share": 0.19,
+          "n_deptos": 5,
+          "penetracion": 26,
+          "seg": "economica",
+          "presencia": {
+            "Canelones": 3,
+            "Tacuarembó": 2,
+            "San José": 1,
+            "Maldonado": 2,
+            "Florida": 1
+          }
+        },
+        "TVS": {
+          "total": 67,
+          "share": 1.38,
+          "n_deptos": 9,
+          "penetracion": 47,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 8,
+            "Cerro Largo": 9,
+            "Colonia": 4,
+            "Paysandú": 3,
+            "Tacuarembó": 2,
+            "Soriano": 1,
+            "San José": 5,
+            "Maldonado": 11,
+            "Montevideo": 24
+          }
+        },
+        "VERADO": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 1,
+            "Flores": 1
+          }
+        },
+        "VINCE": {
+          "total": 4,
+          "share": 0.08,
+          "n_deptos": 3,
+          "penetracion": 16,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 2,
+            "Tacuarembó": 1,
+            "Rivera": 1
+          }
+        },
+        "VOGE": {
+          "total": 22,
+          "share": 0.45,
+          "n_deptos": 11,
+          "penetracion": 58,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 2,
+            "Colonia": 1,
+            "Durazno": 1,
+            "Paysandú": 1,
+            "Soriano": 2,
+            "Río Negro": 1,
+            "San José": 2,
+            "Maldonado": 3,
+            "Rocha": 2,
+            "Lavalleja": 2,
+            "Montevideo": 5
+          }
+        },
+        "ZENDA": {
+          "total": 49,
+          "share": 1.01,
+          "n_deptos": 7,
+          "penetracion": 37,
+          "seg": "otras",
+          "presencia": {
+            "Canelones": 13,
+            "Colonia": 1,
+            "Flores": 1,
+            "Maldonado": 2,
+            "Rocha": 1,
+            "Florida": 1,
+            "Montevideo": 30
+          }
+        },
+        "ZONTES": {
+          "total": 15,
+          "share": 0.31,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "media",
+          "presencia": {
+            "Canelones": 1,
+            "Montevideo": 14
+          }
+        },
+        "KAWASAKI": {
+          "total": 12,
+          "share": 0.25,
+          "n_deptos": 5,
+          "penetracion": 26,
+          "seg": "premium",
+          "presencia": {
+            "Cerro Largo": 1,
+            "Paysandú": 1,
+            "Treinta y Tres": 1,
+            "Maldonado": 2,
+            "Montevideo": 7
+          }
+        },
+        "MOTO MORINI": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Cerro Largo": 1
+          }
+        },
+        "VELOSOLEX": {
+          "total": 9,
+          "share": 0.19,
+          "n_deptos": 5,
+          "penetracion": 26,
+          "seg": "electrica",
+          "presencia": {
+            "Cerro Largo": 1,
+            "Colonia": 1,
+            "Soriano": 4,
+            "Maldonado": 1,
+            "Montevideo": 2
+          }
+        },
+        "YIWO TRADING": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "otras",
+          "presencia": {
+            "Cerro Largo": 1,
+            "Montevideo": 1
+          }
+        },
+        "ZXMOTO": {
+          "total": 6,
+          "share": 0.12,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "otras",
+          "presencia": {
+            "Cerro Largo": 1,
+            "Montevideo": 5
+          }
+        },
+        "BETA": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "media",
+          "presencia": {
+            "Colonia": 1,
+            "Maldonado": 1
+          }
+        },
+        "RAVELAND": {
+          "total": 21,
+          "share": 0.43,
+          "n_deptos": 4,
+          "penetracion": 21,
+          "seg": "economica",
+          "presencia": {
+            "Colonia": 8,
+            "Soriano": 8,
+            "San José": 3,
+            "Maldonado": 2
+          }
+        },
+        "GAS GAS": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Paysandú": 1
+          }
+        },
+        "RIP COLOR": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "otras",
+          "presencia": {
+            "Paysandú": 1,
+            "Río Negro": 1
+          }
+        },
+        "SANYANG": {
+          "total": 3,
+          "share": 0.06,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "otras",
+          "presencia": {
+            "Soriano": 1,
+            "Montevideo": 2
+          }
+        },
+        "STAR": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Soriano": 2
+          }
+        },
+        "XMOTOS": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 2,
+          "penetracion": 11,
+          "seg": "economica",
+          "presencia": {
+            "Soriano": 1,
+            "Rocha": 1
+          }
+        },
+        "FEROZ": {
+          "total": 6,
+          "share": 0.12,
+          "n_deptos": 3,
+          "penetracion": 16,
+          "seg": "otras",
+          "presencia": {
+            "Treinta y Tres": 1,
+            "Maldonado": 4,
+            "Rocha": 1
+          }
+        },
+        "LANDFORCE": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Treinta y Tres": 1
+          }
+        },
+        "ROCKET": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Treinta y Tres": 1
+          }
+        },
+        "KAYO": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Maldonado": 1
+          }
+        },
+        "TXM": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Maldonado": 2
+          }
+        },
+        "VESPA": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "premium",
+          "presencia": {
+            "Maldonado": 1
+          }
+        },
+        "COMET BRAND CM120": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Florida": 1
+          }
+        },
+        "CITY COCO": {
+          "total": 2,
+          "share": 0.04,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "economica",
+          "presencia": {
+            "Montevideo": 2
+          }
+        },
+        "KYMCO": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Montevideo": 1
+          }
+        },
+        "NIU": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Montevideo": 1
+          }
+        },
+        "TIMA": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Montevideo": 1
+          }
+        },
+        "VMOTO": {
+          "total": 29,
+          "share": 0.6,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Montevideo": 29
+          }
+        },
+        "YADEA": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Montevideo": 1
+          }
+        },
+        "YASUKI CHANGHE": {
+          "total": 1,
+          "share": 0.02,
+          "n_deptos": 1,
+          "penetracion": 5,
+          "seg": "otras",
+          "presencia": {
+            "Montevideo": 1
+          }
+        }
+      },
+      "seg_tot": {
+        "economica": 3660,
+        "media": 442,
+        "premium": 539,
+        "electrica": 18,
+        "otras": 194
       }
     }
   },
